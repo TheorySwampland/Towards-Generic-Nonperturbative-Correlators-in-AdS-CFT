@@ -1,0 +1,164 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{115F64}
+\definecolor{dark}{HTML}{163645}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,
+pdftitle={The cubic response of the N=1 Janus interface}]{hyperref}
+\newcommand{\bea}{\begin{equation}\begin{aligned}}
+\newcommand{\eea}{\end{aligned}\end{equation}}
+\newcommand{\heading}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\titleline}[1]{{\LARGE\bfseries\color{dark}#1}\par\smallskip}
+\newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.055}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\bfseries JANUS\quad / \quad CUBIC RESPONSE}
+\fancyhead[R]{\small Planar $\mathcal N=4$ SYM}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}\href{https://github.com/TheorySwampland/Towards-Generic-Nonperturbative-Correlators-in-AdS-CFT}{TheorySwampland\quad / \quad AdS/CFT correlators}\qquad\href{https://github.com/TheorySwampland/Towards-Generic-Nonperturbative-Correlators-in-AdS-CFT/blob/main/CONTRIBUTING.md}{Project credits}}
+\fancyfoot[R]{\small\thepage}
+\begin{document}
+\titleline{The cubic response of the $\mathcal N=1$ Janus interface}
+We study the improved Lagrangian one-point function on the positive side of the
+$SU(3)$-invariant Janus interface. The first nonlinear response is an integral
+of the ambient four-point function. Four weak coefficients and a strong-coupling
+benchmark constrain its continuation. The physical answer at general coupling
+remains open.
+
+\heading{The interface observable}
+Let $d=x^3>0$ and $\lambda_\pm=\lambda/(1\mp\gamma)$ at fixed harmonic mean
+$\lambda$. We take the planar limit of $SU(N)$ SYM at zero theta angle and
+choose the orientation of the jump so the linear coefficient is positive.
+The preserved $\mathcal N=1$ supersymmetry is three-dimensional. We define
+\bea
+ C_+&=\frac{16\pi^2d^4}{3(N^2-1)}
+ \langle\mathcal O_{\mathcal L}(x)\rangle_+
+ =\gamma+f_3(\lambda)\gamma^3+O(\gamma^4).
+\eea
+Use the smooth action of \arx{hep-th/0603013}{D'Hoker, Estes and Gutperle},
+Eq.~(5.15), including the term quadratic in the coupling gradient.
+For the diagonal deformation $(1,m_1,m_2,m_3)$, flavour permutations and
+pairwise sign flips restrict the cubic coefficient to
+$A_0+A_2\sum_i m_i^2+A_3m_1m_2m_3$. The localized cases $(1,0,0)$ and
+$(1,1,1)$ give zero by \arx{2609.09303}{He, Uhlemann and Vallarino},
+Secs.~3.1 and 5.1. Thus $A_2=-A_0$ and $f_3=A_0=A_3/2$.
+This selects three distinct linear wall insertions.
+
+\heading{The line and the contact}
+For $a=\lambda/(16\pi^2)$ write $f_3\sim\sum_{L\ge1}c_La^L$.
+In the notation of \arx{2003.08412}{Chester and Pufu}, Appendix C.1,
+put $[a^L]\mathcal T=4U^2\mathcal H_L/(N^2-1)$.
+The mixed Ward operator acts on $B=V\mathcal T/U$ as
+$U^3\Delta_4 B/32$, where $U=x^2+y^2$, $V=(1-x)^2+y^2$ and
+$\Delta_4=\partial_x^2+\partial_y^2+(2/y)\partial_y$.
+The measure $dU\,dV=4y\,dx\,dy$ turns its integral into the boundary
+term $-4\int_{\mathbb R}B(x,0)\,dx$ after stripping the prefactors.
+Including the wall normalization and folding the real line by crossing gives
+\bea
+ c_L&=-\frac{3}{4\pi^2}\int_0^1 t^2(1-t)^2
+ \mathcal H_L(t^2,(1-t)^2)\,dt .
+\eea
+The smooth limit retains a finite contact. In the six-loop plane calculation
+the separated and triple-contact terms have relative weights $6$ and $2$.
+With the separated term defined at distinct wall points the contact gives
+$c_6/4$ and is already included in (2). The companion derivation in
+\texttt{work/contact.md} gives the moving-boundary calculation.
+
+\newpage
+\titleline{Weak coupling and the first independent tests}
+Writing $\zeta_j=\zeta(j)$, we obtain
+\bea
+ c_1&=1,\qquad c_2=-6-2\pi^2,\qquad
+ c_3=72+120\zeta_3+\frac{56}{15}\pi^4,\\
+ c_4&=-1920-56\pi^2-\frac{104}{15}\pi^4-\frac{5942}{945}\pi^6\\
+ &\hspace{1em}+(1104+32\pi^2)\zeta_3-288\zeta_3^2-4104\zeta_5 .
+\eea
+\heading{Two reductions at four loops}
+In the folded discontinuity method the leading long term is $Cz^{\gamma_K}$.
+The constant $C$ is one quarter of the squared OPE coefficient in
+\arx{1607.02195}{Gon\c calves}, footnote 3. Integrating with $dz/z$ before
+expanding gives an endpoint contribution
+\bea
+ E&=\frac{C}{2\pi^2\gamma_K}\left(1-\cos\pi\gamma_K\right),\\
+ [a^4]E&=-3520-624\zeta_3-1320\zeta_5+288\pi^2.
+\eea
+Define $\Phi$ by applying $\partial_{\log z}^2$ to the weighted four-loop
+integrand in (2) at fixed Taylor coefficients. Its constant power of $z$
+is $3456\log^2z-13824\log z+16128+3456\zeta_3$. The remaining finite part
+integrates $(\Phi/4-\pi^2\partial_{\log z}^2\Phi/48)(1-z)^2$ with measure
+$dz/z$, subtracting only the constant power of $z$ including its logarithms.
+
+The direct Euclidean calculation uses the four-loop function of
+\arx{2612.18437}{He and Jiang}. Its diagonal convention is
+$2H_4=z^2(1-z)^2\mathcal H_4$. Reduction to Euler sums gives
+\bea
+ 3\int_0^1H_4\,dz={}&23040\zeta_2+4032\zeta_2^2+
+ \frac{14976}{5}\zeta_2^3+\frac{570432}{35}\zeta_2^4\\
+ &-13248\zeta_2\zeta_3-2304\zeta_2^2\zeta_3+
+ 3456\zeta_2\zeta_3^2+49248\zeta_2\zeta_5.
+\eea
+Multiplication by $-1/(12\zeta_2)$ reproduces $c_4=-12158.10121932\ldots$.
+Both routes use (2). The second bypasses the contour assumption.
+
+\heading{Beyond four loops}
+The signed five-loop numerator is positive on distinct Euclidean points.
+The accompanying certificate verifies 390 squares by exact integer arithmetic.
+The cusp reconstruction through nine loops checks integrands only.
+The recorded sampling estimates are
+\bea
+ c_5&=244100\pm250,\qquad c_6=-4759371\pm960.
+\eea
+The original two rational approximants miss $c_6$ by 10.34 and 13.23 quoted
+standard errors. Subsequent forms were selected using the same measurement.
+The original sampling streams are unavailable. The release reproduces the
+aggregation from rounded entries.
+
+\newpage
+\titleline{Strong coupling and the continuation problem}
+Let $G=\sqrt{\lambda}$. The classical value follows from the small jump limit
+of \arx{2609.09303}{He, Uhlemann and Vallarino}, Eq.~(5.51).
+The string terms use \arx{2306.12786v3}{Alday and Hansen v3}, Eq.~(5.14).
+The benchmark through $G^{-8}$ is
+\bea
+ f_3={}&\frac1{35}-\frac{216\zeta_3}{1001G^3}
+ -\frac{270\zeta_5}{221G^5}+\frac{414720\zeta_3^2}{46189G^6}\\
+ &-\frac{74657295\zeta_7}{739024G^7}
+ +\frac{55987200\zeta_3\zeta_5}{62491G^8}+o(G^{-8}).
+\eea
+
+\heading{A direction invisible to localization}
+In centered Mellin variables $s_i=2/3-2h_i$ with $\sum_i h_i=1$,
+write $H=h_1h_2h_3$. The Janus polynomial functional is
+$J[P]=-B_{1/2}[H^2P]/4$. Mellin convolution fixes the moments
+for $n=\sum_i m_i$,
+\bea
+ B_d\left[\prod_i(h_i)_{m_i}\right]
+ &=\frac{n!\prod_i(d)_{m_i}}{(3d-1)_{n+1}} .
+\eea
+Here $(h)_m$ denotes the rising factorial. Strip $\zeta_3\zeta_5$ from
+the polynomials at $G^{-8}$ and subtract \arx{2306.12786v2}{v2} from v3.
+The difference gives
+\bea
+ (I_2,I_4,J)[P_8^{(3)}-P_8^{(2)}]&=(0,0,114739200/323323).
+\eea
+Thus both protected integrals miss a change visible to the interface. The
+string calculation provides a target for the weak reconstruction.
+
+\heading{A candidate at finite coupling}
+For $v=\lambda/\pi^2$ and $y=v/(1+v)$ consider the signed graph moments
+\bea
+ k_n&=\frac1{35}-\sum_{j=1}^n\binom nj\frac{c_j}{16^j},\qquad
+ f_{\rm gr}=\frac1{35}-(1-y)\sum_{n\ge0} k_n y^n .
+\eea
+The relation $(1-y)\sum_{n\ge j}\binom nj y^n=v^j$ fixes the weak expansion
+formally. Suppose a positive measure of mass $1/35$ has moments
+$j!(-1)^{j+1}c_j/16^j$ for $j>0$ and $M=\int e^{t/2}\,d\sigma(t)<\infty$.
+Then $k_n$ integrates the Laguerre polynomial $L_n(t)$ against this measure.
+Since $|L_n(t)|\le e^{t/2}$, truncation at order $N$ has error at most
+$M y^{N+1}$ for $v\ge0$. The moment hypothesis is open. To recover the
+physical response one must also identify the continuation and obtain (7)
+from the same sum. The formal weak identity alone gives neither conclusion.
+\end{document}

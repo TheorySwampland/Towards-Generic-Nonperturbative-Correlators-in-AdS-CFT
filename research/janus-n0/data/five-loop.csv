@@ -1,0 +1,6 @@
+method,h,batches,histories_per_batch_or_run,estimate,empirical_error
+contour,0.48,96,1000000,624619,111380
+contour,0.55,32,600000,440896,163915
+contour,0.64,96,1048576,555509,46641
+subtraction,,90,10000,517030,15354
+auxiliary,,,240000,579913,25754

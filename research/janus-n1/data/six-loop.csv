@@ -1,0 +1,4 @@
+sampling,samples,estimate,error,weight
+stratified,154138624,-4750825,9405,0.0085
+importance,616563072,-4758841,2296,0.1615
+randomized-sobol,2500526080,-4759562,1062,0.83

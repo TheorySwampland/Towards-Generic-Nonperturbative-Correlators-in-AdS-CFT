@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the specific research note or calculation you use. Include the commit or release identifier."
+type: software
+title: "Towards Generic Nonperturbative Correlators in AdS/CFT"
+authors:
+  - family-names: "He"
+    given-names: "Dongming"
+repository-code: "https://github.com/TheorySwampland/Towards-Generic-Nonperturbative-Correlators-in-AdS-CFT"
+abstract: "Research notes, numerical data and verification software for reconstructing Janus one-point functions and the planar stress-tensor multiplet four-point function from weak- and strong-coupling expansions."
+keywords:
+  - "AdS/CFT"
+  - "Janus interfaces"
+  - "Correlation functions"
+  - "Supersymmetric Yang-Mills theory"

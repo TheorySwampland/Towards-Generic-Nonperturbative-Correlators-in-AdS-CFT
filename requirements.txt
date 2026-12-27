@@ -1,0 +1,4 @@
+# Tested versions for the numerical checks and the four-point example.
+mpmath==1.3.0
+numpy==2.1.2
+sympy==1.13.3
